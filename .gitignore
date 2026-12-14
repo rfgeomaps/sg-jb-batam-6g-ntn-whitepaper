@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.tif
+*.tiff
+*.gpkg
+*.parquet
+*.grd
+*.bil
+*.env
+*.key
+*.pem
+*.pdf

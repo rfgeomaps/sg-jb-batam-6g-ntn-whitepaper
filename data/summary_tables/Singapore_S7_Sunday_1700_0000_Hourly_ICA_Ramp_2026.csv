@@ -1,0 +1,8 @@
+hour_window_sun,woodlands_ica_phys,woodlands_ica_rf_active,tuas_ica_phys,tuas_ica_rf_active,dispersal_hubs_rf_active,batam_last_ferry_rf_active,ai_ran_border_action,total_ica_and_dispersal_rf_active
+17:00–18:00,58000,48700,22000,17800,26000,8200,Pre-warm MY->SG RRC attach pools & Causeway sectors,100700
+18:00–19:00,84000,72200,32000,26400,39000,14500,Activate full CA + CIQ Indoor IBS power,152100
+19:00–20:00,108000,94000,42000,35100,51000,19200,Peak Causeway/Tuas jam + HarbourFront last-ferry overlap,199300
+20:00–21:00,126000,110900,48000,40300,61000,16800,ABSOLUTE WEEKLY BORDER PEAK (151.2K RF-active at ICA),229000
+21:00–22:00,122000,107400,44000,36900,64000,9500,Peak Woodlands/Kranji MRT & Grab dispersal; inland CBD sleeps,217800
+22:00–23:00,96000,83500,31000,25700,52000,3100,Sleep-Deferral Active: keep 100% North/West border cells awake,164300
+23:00–00:00,62000,53300,18000,14800,34000,1200,Last-train & Grab tail; release border cells to sleep 00:30 Mon,103300

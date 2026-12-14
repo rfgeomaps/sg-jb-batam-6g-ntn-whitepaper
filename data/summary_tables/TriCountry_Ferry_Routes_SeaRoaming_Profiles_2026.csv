@@ -1,0 +1,11 @@
+route_name,ferry_operators,border_path,crossing_mins,daily_sailings,total_km,sg_dom_km,my_dom_km,id_dom_km,ping_pong_billshock_km,weak_signal_sat_km,expected_plmn_switches,triple_country_trap,bill_shock_risk_tier
+HarbourFront (SG) <-> Batam Centre (ID),BatamFast · Sindo · Majestic,SG <-> ID,50,62,30.91,9.89,0.0,15.33,5.69,0.0,2,False,HIGH_PING_PONG
+HarbourFront (SG) <-> Harbour Bay (ID),Horizon Fast Ferry,SG <-> ID,45,28,23.56,9.67,0.0,8.43,5.46,0.0,2,False,HIGH_PING_PONG
+HarbourFront (SG) <-> Sekupang (ID),Sindo · BatamFast,SG <-> ID,45,24,19.41,9.09,0.0,8.6,1.72,0.0,2,False,MODERATE_SEA_TRANSITION
+HarbourFront (SG) <-> Waterfront City (ID),BatamFast · Sindo,SG <-> ID,45,10,21.39,9.1,0.0,10.33,1.97,0.0,2,False,MODERATE_SEA_TRANSITION
+Tanah Merah (SG) <-> Nongsapura (ID),BatamFast (Nongsa Shuttle),SG <-> ID,35,18,17.66,0.25,0.0,6.62,10.79,0.0,2,False,HIGH_PING_PONG
+Tanah Merah (SG) <-> Bintan BBT (ID),Bintan Resort Ferries,SG <-> ID,60,14,28.5,1.73,0.0,14.62,12.14,0.0,4,False,HIGH_PING_PONG
+Tanah Merah (SG) <-> Desaru Coast (MY),BatamFast (Desaru),SG <-> MY,90,6,25.34,7.7,0.0,0.0,17.64,0.0,3,False,HIGH_PING_PONG
+Changi Point (SG) <-> Penggerang / Tg Belungkor (MY),Regional East Ferry,SG <-> MY,45,16,13.99,11.05,0.0,0.0,2.95,0.0,4,False,MODERATE_SEA_TRANSITION
+"Batam Centre (ID) <-> Stulang Laut (JB, MY)",Dolphin · Indomal · Pintas,ID -> SG -> MY,105,18,60.25,25.15,3.73,14.44,16.93,0.0,11,True,EXTREME_TRIPLE_COUNTRY_TRAP
+"Harbour Bay (ID) <-> Puteri Harbour (JB, MY)",Dolphin · Putri Anggreni,ID -> SG -> MY,90,12,60.91,35.3,6.21,13.42,5.97,0.0,4,True,EXTREME_TRIPLE_COUNTRY_TRAP

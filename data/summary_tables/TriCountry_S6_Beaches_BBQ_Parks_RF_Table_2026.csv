@@ -1,0 +1,35 @@
+country,hub_name,short_label,s6_weekend_eve_pop,outdoor_share,sunset_ul_multiplier,coastal_roaming_risk
+Singapore,"East Coast Park (15 km BBQ, Beach & Cycling Belt A-H)",East Coast Park (15 km),135000,0.96,2.6,MEDIUM_ID_STRAIT_LOS
+Singapore,"Marina Bay Promenade, Barrage Roof Lawn & Gardens by the Bay",Marina Bay / Barrage / Gardens,145000,0.92,3.1,LOW_CBD_INLAND
+Singapore,"Sentosa Beaches (Siloso, Palawan, Tanjong) & Boardwalk",Sentosa Beaches,95000,0.9,2.8,MEDIUM_ID_STRAIT_LOS
+Singapore,"West Coast Park, Labrador Reserve & Keppel Bay",West Coast Park / Labrador,58000,0.95,2.4,LOW_WEST_STRAIT
+Singapore,Pasir Ris Park & Beach (BBQ Pits & Mangrove Boardwalk),Pasir Ris Park & Beach,52000,0.96,2.3,HIGH_MY_JOHOR_STRAIT
+Singapore,Changi Beach Park & Changi Village Waterfront,Changi Beach Park,48000,0.95,2.4,EXTREME_MY_PENGERANG
+Singapore,"Punggol Waterway Park, Punggol Point Beach & Coney Island",Punggol Waterway / Point,68000,0.95,2.5,HIGH_MY_JOHOR_STRAIT
+Singapore,Woodlands Waterfront Park & Jetty,Woodlands Waterfront,26000,0.96,2.3,EXTREME_MY_OVERSHOOT
+Singapore,Sembawang Park & Beach BBQ Belt,Sembawang Park & Beach,20000,0.96,2.3,EXTREME_MY_OVERSHOOT
+Singapore,Singapore Botanic Gardens (UNESCO) & Symphony Lawn,Botanic Gardens,55000,0.95,2.4,NONE
+Singapore,Jurong Lake Gardens (Lakeside & Chinese/Japanese Gardens),Jurong Lake Gardens,52000,0.95,2.3,NONE
+Singapore,Bishan-Ang Mo Kio Linear River Park,Bishan-AMK Park,48000,0.95,2.2,NONE
+Singapore,Kallang Riverside Park & National Stadium Sports Hub,Kallang / Sports Hub,85000,0.85,2.9,NONE
+Singapore,"Clarke Quay, Robertson Quay & Boat Quay Riverfront",Clarke / Boat Quay,72000,0.84,2.8,NONE
+Singapore,Bedok Reservoir Park Waterfront,Bedok Reservoir Park,24000,0.96,2.1,NONE
+Singapore,MacRitchie Reservoir Park & TreeTop Trail,MacRitchie Reservoir,22000,0.97,2.0,NONE
+Singapore,Lower Seletar Reservoir & Yishun Dam Sunset Spot,Lower Seletar / Yishun Dam,16000,0.97,2.2,MEDIUM_MY_STRAIT
+Singapore,Lazarus Island & St. John's Island Beaches,Lazarus / St. John's,12000,0.98,2.5,MEDIUM_ID_STRAIT_LOS
+Malaysia (Johor Bahru),Danga Bay Waterfront Promenade & Country Garden Beach,Danga Bay Beach,62000,0.92,2.6,HIGH_SG_OVERSHOOT
+Malaysia (Johor Bahru),Puteri Harbour Marina Waterfront (Iskandar Puteri),Puteri Harbour,34000,0.92,2.5,HIGH_SG_TUAS_LOS
+Malaysia (Johor Bahru),Forest City Beach & Coastal Picnic Park,Forest City Beach,28000,0.92,2.4,EXTREME_SG_TUAS_LOS
+Malaysia (Johor Bahru),Senibong Cove Marina Waterfront (Permas Jaya),Senibong Cove,32000,0.92,2.5,EXTREME_SG_SEMBAWANG
+Malaysia (Johor Bahru),Stulang Laut Waterfront Promenade & Seaside Dining,Stulang Laut Waterfront,36000,0.92,2.4,HIGH_SG_OVERSHOOT
+Malaysia (Johor Bahru),Austin Heights Water Park & Mount Austin Evening Food Belt,Mount Austin Eve Belt,58000,0.92,2.7,NONE_INLAND
+Malaysia (Johor Bahru),Taman Merdeka & Hutan Bandar MBJB Evening Park,Taman Merdeka / Hutan Bandar,32000,0.92,2.1,NONE_INLAND
+Malaysia (Johor Bahru),Desaru Coast Beach & Tanjung Balau Belt (East Edge),Desaru / East Coast JB,42000,0.92,2.5,HIGH_COASTAL_NTN
+Indonesia (Batam),Mega Wisata Ocarina & Coastarina Beachfront Park,Ocarina / Coastarina,54000,0.92,2.6,MEDIUM_SG_STRAIT_LOS
+Indonesia (Batam),"Pantai Nongsa, Montigo Resorts & Turi Beach BBQ Strip",Pantai Nongsa / Montigo,32000,0.92,2.7,HIGH_SG_CHANGI_LOS
+Indonesia (Batam),Harbour Bay Waterfront Promenade & Seafood Night Strip,Harbour Bay Promenade,48000,0.92,2.8,HIGH_SG_STRAIT_LOS
+Indonesia (Batam),Engku Putri Park & Dataran Engku Hamidah (Batam Centre),Engku Putri Park,44000,0.92,2.4,NONE_INLAND
+Indonesia (Batam),Bengkong Golden City / Golden Prawn Waterfront,Bengkong Golden City,46000,0.92,2.5,MEDIUM_SG_STRAIT_LOS
+Indonesia (Batam),Barelang Bridge 1-2 & Pantai Melur / Mirota / Viovio Trail,Barelang Beach Trail,52000,0.92,2.4,COASTAL_TOURISM
+Indonesia (Batam),Pantai Tanjung Pinggir & Sekupang Sunset Park,Pantai Tanjung Pinggir,26000,0.92,2.6,EXTREME_SG_MBS_LOS
+Indonesia (Batam),Pantai Marina Waterfront City Promenade,Pantai Marina Waterfront,24000,0.92,2.5,MEDIUM_SG_STRAIT_LOS
