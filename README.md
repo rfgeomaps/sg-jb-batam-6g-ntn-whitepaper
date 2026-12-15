@@ -5,7 +5,7 @@
 **Coordinate Frame:** `EPSG:32648` (WGS84 / UTM Zone 48N) · **Format:** Portrait A4 Two-Column Publication (9 Pages) · **License:** `CC BY 4.0`
 
 > **Authoritative 9-Page Publication PDF (`4.15 MB`, Classic Black-and-White Portrait Two-Column Layout):**  
-> Per **IEEE PSPB Section 8.1.9**, the manuscript PDF is submitted first to **IEEE TechRxiv** *(DOI link added upon posting)* and hosted on **[rfgeomaps.com/regional-showcase.html](https://rfgeomaps.com/regional-showcase.html)** so automated preprint similarity checks stay clean. This repository serves as the open **high-resolution figure (`10` plates) & summary-table (`8` CSVs) companion**; the TechRxiv-stamped PDF will be attached to the `v1.0.0` GitHub Release immediately after DOI issuance.  
+> Per **IEEE PSPB Section 8.1.9**, the manuscript PDF is archived first on **Zenodo / IEEE TechRxiv** *(DOI link added upon posting)* and hosted on **[rfgeomaps.com/regional-showcase.html](https://rfgeomaps.com/regional-showcase.html)** so automated preprint similarity checks stay clean. This repository serves as the open **high-resolution figure (`10` plates) & summary-table (`8` CSVs) companion**; the DOI-stamped PDF will be attached to the `v1.0.0` GitHub Release immediately after DOI issuance.  
 > **Companion 2026 Repository (3D RF Ray-Tracing, Open-LiDAR Resolution Physics & GPU Scaling):**  
 > [`rfgeomaps/3d-raytracing-frequency-resolution-whitepaper`](https://github.com/rfgeomaps/3d-raytracing-frequency-resolution-whitepaper) (`RFGM-WP-3DRT-GPU-2026-V4-PUB`)
 
@@ -117,7 +117,7 @@ Click GitHub's **"Cite this repository"** button (powered by [`CITATION.cff`](CI
   howpublished = {Technical White Paper \& Open Showcase Repository, \url{https://github.com/rfgeomaps/sg-jb-batam-6g-ntn-whitepaper}},
   month        = dec,
   year         = {2026},
-  note         = {RFGeoMaps \& RFeX Research Engineering Team; Coordinate Frame EPSG:32648}
+  note         = {RFGeoMaps \& RFeX Research; Coordinate Frame EPSG:32648}
 }
 ```
 
