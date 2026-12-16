@@ -1,13 +1,16 @@
 # Cross-Border 5G-Advanced, 6G FR3 & LEO NTN Capacity Planning Across Singapore, Johor Bahru & Batam (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25270117.svg)](https://doi.org/10.5281/zenodo.25270117)
+
 **Technical White Paper & High-Resolution Geospatial Showcase**  
 **Author:** Sithu Hein (RFGeoMaps & RFeX Research)  
+**Permanent DOI:** [`10.5281/zenodo.25270117`](https://doi.org/10.5281/zenodo.25270117) *(All versions: [`10.5281/zenodo.25270116`](https://doi.org/10.5281/zenodo.25270116))*  
 **Coordinate Frame:** `EPSG:32648` (WGS84 / UTM Zone 48N) · **Format:** Portrait A4 Two-Column Publication (9 Pages) · **License:** `CC BY 4.0`
 
 > **Authoritative 9-Page Publication PDF (`4.15 MB`, Classic Black-and-White Portrait Two-Column Layout):**  
-> Per **IEEE PSPB Section 8.1.9**, the manuscript PDF is archived first on **Zenodo / IEEE TechRxiv** *(DOI link added upon posting)* and hosted on **[rfgeomaps.com/regional-showcase.html](https://rfgeomaps.com/regional-showcase.html)** so automated preprint similarity checks stay clean. This repository serves as the open **high-resolution figure (`10` plates) & summary-table (`8` CSVs) companion**; the DOI-stamped PDF will be attached to the `v1.0.0` GitHub Release immediately after DOI issuance.  
-> **Companion 2026 Repository (3D RF Ray-Tracing, Open-LiDAR Resolution Physics & GPU Scaling):**  
-> [`rfgeomaps/3d-raytracing-frequency-resolution-whitepaper`](https://github.com/rfgeomaps/3d-raytracing-frequency-resolution-whitepaper) (`RFGM-WP-3DRT-GPU-2026-V4-PUB`)
+> Published permanently on **[Zenodo (`10.5281/zenodo.25270117`)](https://doi.org/10.5281/zenodo.25270117)** and attached to the **[`v1.0.0` GitHub Release](https://github.com/rfgeomaps/sg-jb-batam-6g-ntn-whitepaper/releases/tag/v1.0.0)** (`5G_6G_NTN_SEZ_CrossBorder_WhitePaper_2026.pdf`). This repository serves as the open **high-resolution figure (`10` plates) & summary-table (`8` CSVs) companion**.  
+> **Companion 2026 White Paper (3D RF Ray-Tracing, Open-LiDAR Resolution Physics & GPU Scaling):**  
+> [`rfgeomaps/3d-raytracing-frequency-resolution-whitepaper`](https://github.com/rfgeomaps/3d-raytracing-frequency-resolution-whitepaper) · DOI: [`10.5281/zenodo.25270246`](https://doi.org/10.5281/zenodo.25270246)
 
 ---
 
@@ -114,10 +117,12 @@ Click GitHub's **"Cite this repository"** button (powered by [`CITATION.cff`](CI
 @misc{hein2026crossborder6gntn,
   author       = {Sithu Hein},
   title        = {{Cross-Border 5G-Advanced, 6G FR3 \& LEO NTN Capacity Planning Across Singapore, Johor Bahru \& Batam: Spatial-Temporal Mobility, Maritime Sea-Roaming \& SEZ Case Studies}},
-  howpublished = {Technical White Paper \& Open Showcase Repository, \url{https://github.com/rfgeomaps/sg-jb-batam-6g-ntn-whitepaper}},
+  howpublished = {Zenodo Technical White Paper \& Open Showcase Repository},
   month        = dec,
   year         = {2026},
-  note         = {RFGeoMaps \& RFeX Research; Coordinate Frame EPSG:32648}
+  doi          = {10.5281/zenodo.25270117},
+  url          = {https://doi.org/10.5281/zenodo.25270117},
+  note         = {RFGeoMaps \& RFeX Research; Coordinate Frame EPSG:32648; Companion repo: https://github.com/rfgeomaps/sg-jb-batam-6g-ntn-whitepaper}
 }
 ```
 

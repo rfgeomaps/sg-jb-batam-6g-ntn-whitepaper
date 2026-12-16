@@ -3,7 +3,8 @@ message: "If you reference this white paper, figures, or summary tables in engin
 type: report
 title: "Cross-Border 5G-Advanced, 6G FR3 & LEO NTN Capacity Planning Across Singapore, Johor Bahru & Batam: Spatial-Temporal Mobility, Maritime Sea-Roaming & SEZ Case Studies"
 version: "1.0.0"
-date-released: "2026-12-14"
+doi: "10.5281/zenodo.25270117"
+date-released: "2026-12-16"
 url: "https://github.com/rfgeomaps/sg-jb-batam-6g-ntn-whitepaper"
 repository-code: "https://github.com/rfgeomaps/sg-jb-batam-6g-ntn-whitepaper"
 license: "CC-BY-4.0"
